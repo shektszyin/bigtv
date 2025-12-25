@@ -1,0 +1,10 @@
+
+{
+  "name": "大電視 Charades",
+  "description": "A mobile-optimized party game for teams to act out and guess words. Supports English and Traditional Chinese.",
+  "requestFramePermissions": [
+    "camera",
+    "accelerometer",
+    "gyroscope"
+  ]
+}
